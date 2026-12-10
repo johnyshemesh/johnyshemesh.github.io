@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ג׳וני שמש – בודק תוכנה</title>
+<meta name="claude:search" content="אתר קורות חיים אישי של בודק תוכנה (QA ידני ואוטומציה). מציג כלים וטכנולוגיות, פרויקטי בדיקות Web, Mobile ואוטומציה ב־Playwright עם קישורים, ניסיון תעסוקתי, השכלה ופרטי קשר. עיצוב בכחול כהה עם סימוני בדיקה ירוקים, בעברית ומימין לשמאל. דף נחיתה / רזומה אונליין / פורטפוליו.">
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f9;--surface:#fff;--ink:#16212c;--muted:#556372;--navy:#1b3a57;--pass:#1f8a5b;--line:#d5dde5;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a24;--surface:#16242f;--ink:#e6edf3;--muted:#9fb0c0;--navy:#8fb8dc;--pass:#4cc38a;--line:#2a3b4a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a24;--surface:#16242f;--ink:#e6edf3;--muted:#9fb0c0;--navy:#8fb8dc;--pass:#4cc38a;--line:#2a3b4a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Assistant,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+h1,h2{font-family:"Secular One",Assistant,Arial,sans-serif;font-weight:400;line-height:1.15;color:var(--navy)}
+header{padding:4rem 0 2.5rem;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2.6rem,8vw,4.5rem);margin:0}
+.role{font-size:1.4rem;color:var(--pass);font-weight:700;margin:.2rem 0 1rem}
+.lead{max-width:40rem;color:var(--muted);margin:0 0 1.5rem}
+.contact{display:flex;flex-wrap:wrap;gap:.6rem}
+.contact a{color:var(--navy);text-decoration:none;border:1px solid var(--line);background:var(--surface);padding:.45rem .9rem;border-radius:2rem;font-weight:600}
+.contact a:hover,.contact a:focus-visible{border-color:var(--navy)}
+a:focus-visible{outline:2px solid var(--pass);outline-offset:2px}
+section{padding:2.5rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.9rem;margin:0 0 1.2rem}
+.run{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:.5rem;overflow:hidden}
+.run li{display:grid;grid-template-columns:2rem 11rem 1fr;gap:.5rem;padding:.7rem 1rem;border-top:1px solid var(--line);align-items:baseline}
+.run li:first-child{border-top:0}
+.run .ok{color:var(--pass);font-weight:700}
+.run .k{color:var(--muted)}
+.run .v{font-weight:600;direction:ltr;text-align:right}
+@media(max-width:560px){.run li{grid-template-columns:1.5rem 1fr}.run .v{grid-column:2}}
+.proj{margin-bottom:2rem}
+.exp{margin:0;padding-inline-start:1.2rem;max-width:46rem}
+.exp li{margin-bottom:.8rem}
+.proj h3,.job h3{margin:0 0 .3rem;font-size:1.2rem}
+.proj ul,.job ul{margin:.3rem 0 .6rem;padding-inline-start:1.2rem;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
+.links a{color:var(--pass);font-weight:600}
+.job{margin-bottom:1.6rem}
+.when{color:var(--muted);font-size:.95rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>ג׳וני שמש</h1>
+<p class="role">בודק תוכנה – QA ידני ואוטומציה</p>
+<p class="lead">בוגר קורס QA ידני ואוטומציה, בעל ידע במתודולוגיות בדיקות Web ו־Mobile לפי ISTQB. ניסיון מעשי בכתיבת מסמכי SRS, STP, STD ו־STR, ניתוח דרישות, בניית תסריטי בדיקה ודיווח באגים. ירידה לפרטים, חשיבה אנליטית ולמידה עצמית.</p>
+<nav class="contact">
+<a href="mailto:johan.shim@gmail.com">johan.shim@gmail.com</a>
+<a href="tel:0584379525">058-4379525</a>
+<a href="https://linkedin.com/in/johny-shemesh-880840373" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/johnyshemesh/playwright-testing" target="_blank" rel="noopener">GitHub</a>
+</nav>
+</div></header>
+
+<main class="wrap">
+<section>
+<h2>כלים וטכנולוגיות</h2>
+<ul class="run">
+<li><span class="ok">✓</span><span class="k">מערכות הפעלה</span><span class="v">macOS, Windows, iOS</span></li>
+<li><span class="ok">✓</span><span class="k">שפות תכנות</span><span class="v">SQL, JavaScript, TypeScript</span></li>
+<li><span class="ok">✓</span><span class="k">ניהול בדיקות ובאגים</span><span class="v">Jira, Xray, Qase, Zoho, Excel</span></li>
+<li><span class="ok">✓</span><span class="k">אוטומציה</span><span class="v">Playwright (Page Object Model)</span></li>
+<li><span class="ok">✓</span><span class="k">מסדי נתונים</span><span class="v">SQL (MSSQL Server)</span></li>
+<li><span class="ok">✓</span><span class="k">כלים כלליים</span><span class="v">VSCode, GitHub, Chrome DevTools, AI Tools</span></li>
+</ul>
+</section>
+
+<section>
+<h2>ניסיון מעשי</h2>
+<ul class="exp">
+<li>במהלך הקורס צברתי ניסיון מעשי בבדיקות תוכנה WEB/Mobile, עבודה עם מסמכי (SRS, STP, STD, STR), פירוק פונקציונלי מ־User Stories ל־Given-When-Then, וטכניקות עיצוב בדיקות Black-Box (כגון Equivalence Partitioning ו־State Transition).</li>
+<li>מנוסה בניהול מקרי בדיקה ובאגים ב־Jira Xray, Qase ו־Zoho BugTracker, תחקור API ורשת ב־Chrome DevTools, כתיבת שאילתות SQL/PostgreSQL, ופיתוח בדיקות אוטומציה ב־JavaScript ו־TypeScript עם Playwright ו־Page Object Model, כולל עבודה עם Git ו־GitHub.</li>
+</ul>
+</section>
+
+<section>
+<h2>פרויקטים נבחרים</h2>
+<div class="proj"><h3>פרויקט בדיקות Web</h3>
+<ul><li>פירוק פונקציונלי מ־User Story לתרחישי בדיקה במבנה BDD (Given‑When‑Then).</li>
+<li>טכניקות קופסה שחורה: Equivalence Partitioning, BVA, State Transition.</li>
+<li>ניהול בדיקות ב־Jira ו־Xray: Requirements Coverage, Test Sets, Test Executions ו־Bug Lifecycle.</li></ul>
+<div class="links"><a href="https://docs.google.com/spreadsheets/d/1IHWBb8V1iy_qjeWP7AKkCeOlPIb0bjnWbJoH5MnD2g8/edit?gid=813417691#gid=813417691" target="_blank" rel="noopener">הפרויקט</a><a href="https://docs.google.com/document/d/13725KZSiHpKYKgmcgkQMChgF6YE5dpLnMzw-SGMl3jU/edit?tab=t.0" target="_blank" rel="noopener">STP</a><a href="https://docs.google.com/document/d/1oEjWsAqBDLfV37CLRXSpDKu8hcsvrLgppHvOR3odDiU/edit?tab=t.0" target="_blank" rel="noopener">STR</a></div></div>
+
+<div class="proj"><h3>פרויקט בדיקות Mobile</h3>
+<ul><li>ניהול Test Cases, Test Suites ו־Test Runs ב־Qase, כולל דיווח באגים עם תמונות ולוגים.</li>
+<li>בדיקות GUI, שימושיות, נגישות, סנכרון בין מכשירים, הפרעות, הרשאות, שינויי מסך ותנאי רשת.</li></ul>
+<div class="links"><a href="https://app.qase.io/project/JNM" target="_blank" rel="noopener">Qase</a><a href="https://docs.google.com/spreadsheets/d/1mH8C0I2qbc9_JLvJP0N7XACq3N0tGMhH0fuqY3TyQQQ/edit?gid=0#gid=0" target="_blank" rel="noopener">פירוק פונקציונלי</a><a href="https://docs.google.com/document/d/1PPU06XBkuzS8h9XTxUaXXdKUlHg2MC2fMOJxwjaJYu4/edit?tab=t.0" target="_blank" rel="noopener">STP</a><a href="https://docs.google.com/document/d/1ozxO2eZNCYYRNloNT_HRem7Cju9EFCUQ4wOsTrcu6X0/edit?usp=sharing" target="_blank" rel="noopener">STR</a></div></div>
+
+<div class="proj"><h3>פרויקט בדיקות Web 2 – בדיקות חקרניות</h3>
+<ul><li>בדיקות קישוריות, אבטחה, נגישות, שימושיות, ביצועים, תאימות ו־GUI.</li>
+<li>שימוש ב־Chrome DevTools לבדיקות API וניתוח תעבורת רשת; ניהול באגים ב־Zoho.</li>
+<li>הכנת מסמכי STP, STD ו־STR.</li></ul>
+<div class="links"><a href="https://docs.google.com/spreadsheets/d/1osfWK-TK8naH09VRa7-fmeyIa7ovLPB-p2QAOEanUNE/edit?gid=1813677743#gid=1813677743" target="_blank" rel="noopener">הפרויקט</a><a href="https://docs.google.com/document/d/1eFpwXnj4Bmk4TKRMuFkAY_5YBlsIUGo-NbR3b_aFjcc/edit?tab=t.0" target="_blank" rel="noopener">STP</a><a href="https://docs.google.com/document/d/1nJap9IgiIwzvPQOjSBtkS844gYi78RA3vtKiWEYgXvs/edit?usp=sharing" target="_blank" rel="noopener">STR</a></div></div>
+
+<div class="proj"><h3>תכנון בדיקות – Test Design</h3>
+<ul><li>ניתוח דרישות, הגדרת Test Conditions בפורמט BDD וכתיבת Test Cases חיוביים ושליליים.</li></ul>
+<div class="links"><a href="https://docs.google.com/document/d/1ozxO2eZNCYYRNloNT_HRem7Cju9EFCUQ4wOsTrcu6X0/edit?usp=sharing" target="_blank" rel="noopener">הפרויקט</a></div></div>
+
+<div class="proj"><h3>אוטומציה – Playwright</h3>
+<ul><li>תסריטי E2E לתרחיש רכישה מלא, כתובים ב־TypeScript.</li>
+<li>ארכיטקטורת Page Object Model מודולרית, Assertions וסלקטורים דינמיים.</li></ul>
+<div class="links"><a href="https://github.com/johnyshemesh/playwright-testing" target="_blank" rel="noopener">GitHub</a></div></div>
+</section>
+
+<section>
+<h2>ניסיון תעסוקתי</h2>
+<div class="job"><h3>מחסנאי – החישוק</h3><div class="when">2025 – היום</div>
+<ul><li>קבלת סחורה וקליטתה במחסן, עבודה עם מערכת ממוחשבת לניהול מלאי והזמנות, הכנת משלוחים.</li></ul></div>
+<div class="job"><h3>מלקט / מפעיל מכונה – אגן תעשיות</h3><div class="when">2020 – 2025</div>
+<ul><li>ליקוט והכנת הזמנות, הפעלת מכונת אריזה מתקדמת, עבודה מול Unilever, Ahava, Sabon ועוד.</li></ul></div>
+<div class="job"><h3>מחסנאי ואחראי ייצוא – מעדני מיקי</h3><div class="when">2016 – 2019</div>
+<ul><li>ניהול מחסן מחלקת ייצוא, הזמנות ללקוחות בינלאומיים ועמידה בתקני איכות מזון.</li></ul></div>
+</section>
+
+<section class="two">
+<div><h2>השכלה</h2>
+<p><strong>2026 – בוגר קורס בדיקות תוכנה (QA ידני ואוטומציה)</strong><br>מכללת IPC, כולל תעודת הסמכה</p>
+<p><strong>בגרות מלאה</strong><br>בית ספר עירוני ו׳</p></div>
+<div><h2>שפות</h2>
+<p>עברית – רמה גבוהה מאוד<br>רוסית – שפת אם<br>אנגלית – רמה גבוהה</p></div>
+</section>
+</main>
+<footer class="wrap">ג׳וני שמש · בודק תוכנה</footer>
+</body>
+</html>
